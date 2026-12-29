@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">Jernih Studio</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_compare">Bandingkan</string>
+    <string name="nav_history">Riwayat</string>
+
+    <!-- Studio Screen -->
+    <string name="studio_tagline">Studio Restorasi Video AI</string>
+    <string name="studio_hero_title">Deteksi &amp; Jernihkan Area Buram Secara Presisi</string>
+    <string name="studio_hero_subtitle">Pindai area blur, mosaik, atau piksel rendah dengan AI lalu pulihkan ketajaman dan bandingkan hasilnya langsung di perangkat.</string>
+    <string name="action_pick_video">Pilih Video</string>
+    <string name="action_pick_multiple">Pilih Banyak Video</string>
+    <string name="action_add_more_videos">Tambah</string>
+    <string name="action_scan_all">Pindai Semua</string>
+    <string name="action_save_all">Simpan Semua</string>
+    <string name="action_export_all">Ekspor Semua</string>
+    <string name="label_batch_queue">Antrean Video</string>
+    <string name="action_change_video">Ganti</string>
+    <string name="action_detect_ai">Deteksi AI</string>
+    <string name="action_detecting">Memindai…</string>
+    <string name="action_add_region">Area Manual</string>
+    <string name="action_save_project">Simpan Proyek</string>
+    <string name="action_export_png">Simpan Frame PNG</string>
+    <string name="action_export_mp4">Ekspor Klip MP4</string>
+    <string name="action_retry">Coba Lagi</string>
+    <string name="action_open_studio">Buka di Studio</string>
+    <string name="action_open_compare">Bandingkan</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_confirm_delete">Hapus Proyek</string>
+    <string name="action_share">Bagikan</string>
+    <string name="action_close">Tutup</string>
+
+    <!-- Modes & Controls -->
+    <string name="mode_split">Geser</string>
+    <string name="mode_before">Asli</string>
+    <string name="mode_after">Hasil</string>
+    <string name="mode_detect">Deteksi</string>
+    <string name="preset_de_mosaic">De-Mosaic</string>
+    <string name="preset_de_blur">De-Blur</string>
+    <string name="preset_adaptive">Adaptif</string>
+    <string name="preset_custom">Kustom</string>
+
+    <string name="param_sharpness">Ketajaman</string>
+    <string name="param_deblock">De-Block</string>
+    <string name="param_denoise">Denoise</string>
+    <string name="param_contrast">Kontras</string>
+    <string name="param_feather">Feather Mask</string>
+    <string name="apply_full_frame">Terapkan ke seluruh frame</string>
+
+    <!-- Region & AI Info -->
+    <string name="section_detected_regions">Area Terdeteksi</string>
+    <string name="section_restoration_params">Parameter Restorasi</string>
+    <string name="empty_regions_hint">Tekan "Deteksi AI" untuk memindai area blur/mosaik secara otomatis, atau tambahkan area manual.</string>
+    <string name="honest_disclaimer_title">Catatan Restorasi Optik</string>
+    <string name="honest_disclaimer_body">AI mendeteksi area buram/pikselasi dan menyetel filter restorasi optimal. Piksel asli yang hilang permanen akibat sensor berat tidak dapat direkonstruksi 100%, namun detail tepi, ketajaman, dan kehalusan blok akan ditingkatkan secara optimal.</string>
+
+    <!-- Compare Screen -->
+    <string name="compare_empty_title">Belum Ada Frame Dibandingkan</string>
+    <string name="compare_empty_subtitle">Pilih video di tab Studio atau buka proyek dari Riwayat untuk membandingkan sebelum-sesudah.</string>
+    <string name="compare_label_before">SEBELUM</string>
+    <string name="compare_label_after">SESUDAH</string>
+    <string name="metric_sharpness_before">Skor Asli</string>
+    <string name="metric_sharpness_after">Skor Hasil</string>
+    <string name="metric_improvement">Peningkatan</string>
+    <string name="metric_active_regions">Area Aktif</string>
+    <string name="drag_compare_hint">Geser garis vertikal untuk membandingkan</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Riwayat Proyek</string>
+    <string name="history_search_hint">Cari proyek tersimpan…</string>
+    <string name="history_empty_title">Belum Ada Proyek Tersimpan</string>
+    <string name="history_empty_subtitle">Proyek yang Anda simpan dari Studio akan tampil lengkap dengan pratinjau sebelum-sesudah di perangkat ini.</string>
+    <string name="history_filter_all">Semua</string>
+    <string name="history_filter_exported">Terekspor</string>
+    <string name="delete_dialog_title">Hapus proyek ini?</string>
+    <string name="delete_dialog_message">Snapshot pratinjau lokal dan pengaturan restorasi proyek akan dihapus permanen dari perangkat.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_studio_hero">Ilustrasi studio restorasi video dengan pemisah sebelum dan sesudah</string>
+    <string name="cd_history_empty">Ilustrasi bingkai film dan prisma optik</string>
+    <string name="cd_video_frame">Pratinjau frame video</string>
+    <string name="cd_info_button">Informasi restorasi</string>
+    <string name="cd_compare_handle">Pegangan penggeser perbandingan sebelum dan sesudah</string>
+</resources>

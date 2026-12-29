@@ -1,0 +1,6 @@
+{
+  "name": "Jernih Studio",
+  "description": "Aplikasi studio editor gelap untuk deteksi otomatis area buram atau pikselasi pada video dengan AI, restorasi ketajaman di perangkat, perbandingan sebelum-sesudah, dan penyimpanan proyek lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
